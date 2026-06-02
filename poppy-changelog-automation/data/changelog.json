@@ -1,0 +1,62 @@
+{
+  "versions": [
+    {
+      "version": "0.7.3",
+      "date": "May 27, 2025",
+      "items": [
+        { "tag": "Feature", "title": "Apple Watch app", "description": "Poppy now lives on your wrist with a brand-new Apple Watch app to quickly access briefings.", "image": "" },
+        { "tag": "Feature", "title": "Shared calendars", "description": "You can now add events directly to your shared calendars.", "image": "" },
+        { "tag": "Improvement", "title": "Snappier reminders", "description": "Reminders mark complete instantly, no waiting around.", "image": "" },
+        { "tag": "Feature", "title": "Walking routes", "description": "See elevation along your walking routes in Maps.", "image": "" },
+        { "tag": "Improvement", "title": "Mac companion", "description": "Polished design, and Poppy now reliably starts at login.", "image": "" },
+        { "tag": "Improvement", "title": "Improved briefings", "description": "Poppy should be even more accurate with briefings and suggestions.", "image": "" },
+        { "tag": "Fix", "title": "Bug fixes", "description": "Polishes to make Poppy even more reliable, directly addressing some of the bugs reported here.", "image": "" }
+      ]
+    },
+    {
+      "version": "0.7.2",
+      "date": "May 15, 2025",
+      "items": [
+        { "tag": "Improvement", "title": "More accurate briefings", "description": "Poppy should be even more accurate with briefings and suggestions.", "image": "" },
+        { "tag": "Fix", "title": "Reliability polishes", "description": "Bug fixes to make Poppy even more reliable.", "image": "" }
+      ]
+    },
+    {
+      "version": "0.7.1",
+      "date": "May 10, 2025",
+      "items": [
+        { "tag": "Feature", "title": "WhatsApp support", "description": "Link your WhatsApp account so Poppy can summarize the important messages you need to know.", "image": "" },
+        { "tag": "Improvement", "title": "New onboarding", "description": "A better way to understand how Poppy really helps you in your life.", "image": "" },
+        { "tag": "Improvement", "title": "Easier account linking", "description": "Manage access to Google and Microsoft services right inside your app.", "image": "" },
+        { "tag": "Fix", "title": "UI and reliability fixes", "description": "Various interface polishes to make Poppy even more reliable.", "image": "" }
+      ]
+    },
+    {
+      "version": "0.7",
+      "date": "May 1, 2025",
+      "items": [
+        { "tag": "Feature", "title": "iCloud Mail in Smart Inbox", "description": "iCloud Mail joins Gmail and Outlook in Poppy's Smart Inbox, with briefings parity so nothing slips through.", "image": "" },
+        { "tag": "Feature", "title": "Livelier iMessage replies", "description": "Replies can now shake, bloom, and sparkle. Poppy can also read PDFs, describe videos, and unpack Word, Excel, and PowerPoint files.", "image": "" },
+        { "tag": "Improvement", "title": "Brand-new home screen", "description": "Cleaner layout, smarter suggestions, and a full glow-up for Routines, Alarms and Reminders.", "image": "" },
+        { "tag": "Improvement", "title": "Smarter memory", "description": "Poppy now catches contradictions instead of stacking stale facts, dedupes its own suggestions, and gives distances in miles for US users.", "image": "" },
+        { "tag": "Improvement", "title": "Widgets polished", "description": "Swipe-up PiP, widget previews, slide-down card dismissal, and crisper briefing rendering.", "image": "" }
+      ]
+    },
+    {
+      "version": "0.6.2",
+      "date": "Apr 15, 2025",
+      "items": [
+        { "tag": "Feature", "title": "New proactive actions", "description": "New actions to make Poppy even more proactive throughout your day.", "image": "" },
+        { "tag": "Improvement", "title": "Simpler design", "description": "Visual cleanup and simplifications across the app.", "image": "" },
+        { "tag": "Fix", "title": "Bug fixes and optimizations", "description": "Various bug fixes and performance optimizations.", "image": "" }
+      ]
+    },
+    {
+      "version": "0.6",
+      "date": "Mar 30, 2025",
+      "items": [
+        { "tag": "Feature", "title": "Poppy is live", "description": "The first version of Poppy — your calm, proactive daily companion.", "image": "" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "poppy-changelog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Auto-syncs Poppy's App Store release notes to the Framer changelog and Discord.",
+  "type": "commonjs",
+  "scripts": {
+    "update": "node scripts/update-changelog.js",
+    "dry-run": "DRY_RUN=true node scripts/update-changelog.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
